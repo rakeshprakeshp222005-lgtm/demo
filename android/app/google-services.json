@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708429804467",
+    "project_id": "fir-b0097",
+    "storage_bucket": "fir-b0097.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708429804467:android:1958ade95355cb1686d1c6",
+        "android_client_info": {
+          "package_name": "com.example.shieldher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBymuT9z_X5T4xv_Jshfu0Mc5S02c_rMUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
